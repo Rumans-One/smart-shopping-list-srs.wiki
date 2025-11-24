@@ -89,7 +89,7 @@
 
 7. Связь требований с задачами (Issues)
 
-- Добавление и редактирование позиций — см. Issue #1(https://github.com/Rumans-One/smart-shopping-list-srs/issues/1)  
+- Добавление и редактирование позиций — см. Issue [#1](https://github.com/Rumans-One/smart-shopping-list-srs/issues/1)  
 - Отметка купленных товаров — см. Issue #2  
 - Группировка товаров по категориям — см. Issue #3  
 - Совместное использование списка — см. Issue #4  
